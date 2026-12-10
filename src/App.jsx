@@ -3,6 +3,7 @@ import { MotionConfig } from 'framer-motion';
 import Navbar from './components/Navbar';
 import Hero from './components/Hero';
 import About from './components/About';
+import Certifications from './components/Certifications';
 import Projects from './components/Projects';
 import AIDevelopment from './components/AIDevelopment';
 import Services from './components/Services';
@@ -33,6 +34,7 @@ function App() {
               <About />
             </>
           )}
+          <Certifications />
           <Contact />
         </main>
         <Footer />
