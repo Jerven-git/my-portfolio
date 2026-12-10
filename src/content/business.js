@@ -4,6 +4,7 @@ export const navigationLinks = [
   { label: 'Solutions', href: '#solutions' },
   { label: 'Projects', href: '#projects' },
   { label: 'About', href: '#about' },
+  { label: 'Certifications', href: '#certifications' },
   { label: 'Contact', href: '#contact' },
 ];
 
